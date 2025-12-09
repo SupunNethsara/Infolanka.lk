@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@300;400;500;600;700&display=swap');
+
+body {
+  @apply bg-white text-gray-900 dark:bg-slate-950 dark:text-slate-50;
+  font-family: 'Noto Sans', 'Noto Sans Sinhala', 'Noto Sans Tamil', sans-serif;
+}
+
+.sinhala-text {
+  font-family: 'Noto Sans Sinhala', sans-serif;
+}
+
+.tamil-text {
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+/* React Quill Rich Text Editor Styles */
+.ql-toolbar {
+  @apply rounded-t-lg border-gray-300 bg-gray-50 dark:bg-slate-800 dark:border-slate-700;
+}
+.ql-container {
+  @apply rounded-b-lg border-gray-300 dark:border-slate-700;
+}
+.ql-editor {
+  @apply min-h-[150px] dark:text-white;
+}
+.ql-snow .ql-stroke {
+    @apply dark:stroke-slate-400;
+}
+.ql-snow .ql-picker-label {
+    @apply dark:text-slate-400;
+}
+
+.map-container iframe {
+  transition: filter 0.3s ease-in-out;
+}
+
+.dark .map-container iframe {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Blog post content styling improvements */
+.prose p {
+  @apply text-lg leading-relaxed mb-6 text-justify; /* Improved readability and justified text */
+}
+
+.prose p:first-of-type::first-letter {
+  @apply text-7xl float-left font-bold mr-3 leading-[0.7] text-green-600 dark:text-green-400;
+  padding-top: 4px;
+}
+
+.prose h2, .prose h3 {
+  @apply mt-10 mb-4; /* Add spacing to headings */
+}
+
+.prose ul, .prose ol {
+  @apply pl-6 my-6; /* Indent lists */
+}
+
+.prose li {
+  @apply mb-2; /* Space out list items */
+}
+
+.prose strong {
+  @apply font-semibold; /* Ensure bold text stands out */
+}
+
+.prose blockquote {
+  @apply border-l-4 border-green-500 pl-4 italic my-6 text-gray-600 dark:text-gray-400; /* Style blockquotes */
+}
